@@ -45,3 +45,29 @@ table {
 /**************************************
             DEFAULT STYLES
 **************************************/
+
+/* Style the navigation container */
+.navbar {
+  background-color: #333;
+}
+
+/* Remove bullets/spacing and align items horizontally */
+.navbar ul {
+  list-style-type: none; /* Removes bullet points */
+  margin: 0;             /* Removes default outer spacing */
+  padding: 0;            /* Removes default inner indentation */
+  display: flex;         /* Places list items side-by-side */
+}
+
+/* Style the individual links */
+.navbar li a {
+  display: block;        /* Makes the entire padding area clickable */
+  color: white;
+  text-decoration: none; /* Removes default link underline */
+  padding: 14px 20px;    /* Adds clickable space around text */
+}
+
+/* Add a hover effect */
+.navbar li a:hover {
+  background-color: #555;
+}
