@@ -62,7 +62,7 @@ table {
 
 .nav {
   display: flex;      
-  gap: 20px;          
+  gap: 20px;       
 }
 
 .search {
@@ -87,7 +87,7 @@ table {
 /* Style the individual links */
 .navbar li a {
   display: block;        
-  color: white;
+  color: darkgoldenrod;   
   text-decoration: none; 
   padding: 14px 20px;    
 }
