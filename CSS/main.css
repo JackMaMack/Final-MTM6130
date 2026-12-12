@@ -94,7 +94,8 @@ table {
 
 /* Add a hover effect */
 .navbar li a:hover {
-  background-color: #555;
+  background-color: darkgoldenrod;
+  color: #ffffff;
 }
 
 ul {
