@@ -166,3 +166,11 @@ ul {
     width: 100%;
   }
 }
+
+/*****************************
+		HERO STYLES
+*****************************/
+
+.hero {
+	background-image: url(images/main-banner.jpg);
+}
