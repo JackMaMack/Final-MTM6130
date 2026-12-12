@@ -104,3 +104,29 @@ ul {
   padding: 0;       
   gap: 20px;  
 }
+
+/* this is the search box style */
+.search {
+  position: relative;
+  display: inline-block;
+  width: 280px;
+}
+
+.search input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 38px 10px 12px; /* Right padding prevents text from overlapping the icon */
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%); /* Centers vertically */
+  width: 18px;
+  height: 18px;
+  pointer-events: none; /* Lets clicks pass through to the input */
+}
