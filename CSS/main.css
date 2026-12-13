@@ -64,6 +64,14 @@ h2 {
 	font-weight: 600;
 }
 
+h3 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 1.5em;
+	margin: 15px 0px 15px 10px;
+	color: #000000;
+	font-weight: 600;
+}
+
 /**************************************
             DEFAULT STYLES
 **************************************/
@@ -231,6 +239,7 @@ ul {
 	display: grid;
   	grid-template-columns: 1fr 1fr;
  	gap: 20px;
+	font-family: Arial, Helvetica, sans-serif;
 }
 
 .about-photo img {
@@ -252,6 +261,67 @@ ul {
 }
 
 /*********************************
-		OUR SERVICES STYLES
+	OUR SERVICES STYLES ROW 1
 **********************************/
 
+.our-services {
+	margin-top: 30px;
+	display: grid;
+ 	gap: 20px;
+}
+
+.services-box-row1 {
+	font-family: Arial, Helvetica, sans-serif;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+ 	gap: 20px;
+}
+
+h2.our-services {
+	margin: 30px 0px 10px 0px;
+}
+
+p.our-services {
+	margin: 0px 10px 0px 10px;
+}
+
+button.our-services {
+	background-color: rgb(0, 0, 0);
+	padding: 20px 20px 20px 20px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #ffffff;
+	border: 0px;
+	margin: 15px 0px 10px 10px;
+	width: 100%;
+}
+
+.digital-transformation {
+	max-width: 100%;
+  	height: auto;
+  	display: block; 
+	background-color: rgb(251, 219, 178); 
+	font-family: Arial, Helvetica, sans-serif;
+	
+}
+
+.digital-transformation img,
+.marketing img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.marketing {
+	max-width: 100%;
+  	height: auto;
+  	display: block; 
+	background-color: rgb(251, 219, 178); 
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (max-width: 768px) {
+  .services-box-row1 {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+}
