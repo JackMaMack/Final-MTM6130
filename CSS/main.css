@@ -285,6 +285,21 @@ p.our-services {
 	margin: 0px 10px 0px 10px;
 }
 
+.services-box-feature {
+	max-width: 100%;
+  	height: auto;
+  	display: block; 
+	background-color: rgb(251, 219, 178); 
+	font-family: Arial, Helvetica, sans-serif;
+	
+}
+
+.services-box-feature img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 button.our-services {
 	display: block;
 	width: calc(100% - 20px);
@@ -295,30 +310,6 @@ button.our-services {
 	color: #ffffff;
 	border: 0px;
 	margin: 15px 10px 10px 10px;
-}
-
-.digital-transformation {
-	max-width: 100%;
-  	height: auto;
-  	display: block; 
-	background-color: rgb(251, 219, 178); 
-	font-family: Arial, Helvetica, sans-serif;
-	
-}
-
-.digital-transformation img,
-.marketing img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
-.marketing {
-	max-width: 100%;
-  	height: auto;
-  	display: block; 
-	background-color: rgb(251, 219, 178); 
-	font-family: Arial, Helvetica, sans-serif;
 }
 
 @media (max-width: 768px) {
@@ -339,24 +330,53 @@ button.our-services {
  	gap: 20px;
 }
 
-.services-box-feature {
-	max-width: 100%;
-  	height: auto;
-  	display: block; 
-	background-color: rgb(251, 219, 178); 
-	font-family: Arial, Helvetica, sans-serif;
-	
-}
-
-.services-box-feature img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
-
 @media (max-width: 768px) {
   .services-box-row2 {
     grid-template-columns: 1fr;
     gap: 14px;
   }
 }
+
+/************************************
+			OUR VISION STYLES
+************************************/
+
+
+.our-vision-bg {
+	background-image: url("/images/vision.jpg");
+	height: 250px;
+	background-position: center; 
+ 	background-repeat: no-repeat; 
+  	background-size: cover; 
+	display: flex;
+	justify-content: center; 
+  	align-items: center;  
+	padding: 20px 40px 20px 40px;
+	font-family: Arial, Helvetica, sans-serif;
+	margin: 30px 0px 30px 0px;
+}
+
+h3.our-vision {
+	color: white;
+}
+
+p.our-vision {
+	color: white;
+}
+
+button.our-vision {
+	display: block;
+	box-sizing: border-box; 
+	background-color: rgb(0, 0, 0);
+	padding: 20px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #ffffff;
+	border: 1px rgb(251, 219, 178) solid;
+	margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .our-vision {
+  }
+}
+
