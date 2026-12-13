@@ -57,6 +57,13 @@ h1 {
 	font-weight: 600;
 }
 
+h2 {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 2em;
+	color: #000000;
+	font-weight: 600;
+}
+
 /**************************************
             DEFAULT STYLES
 **************************************/
@@ -217,4 +224,34 @@ ul {
 /************************************
 			ABOUT US STYLES
 ************************************/
+
+.about-us{
+	background-color: rgb(251, 219, 178);                               
+  	padding: 15px 30px;
+	display: grid;
+  	grid-template-columns: 1fr 1fr;
+ 	gap: 20px;
+}
+
+.about-photo img {
+  max-width: 100%;
+  height: auto;
+  display: block; 
+}
+
+.about-content {
+	min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .about-us {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 15px 20px;
+  }
+}
+
+/*********************************
+		OUR SERVICES STYLES
+**********************************/
 
