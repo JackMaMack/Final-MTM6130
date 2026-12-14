@@ -72,6 +72,23 @@ h3 {
 	font-weight: 600;
 }
 
+a:link {
+  color: #f8a007;
+}
+
+a:visited {
+  color: #f8a007;
+}
+
+a:hover {
+  color: #f8a007;
+}
+
+a:active {
+  color: #f8a007;
+}
+
+
 /**************************************
             DEFAULT STYLES
 **************************************/
@@ -457,12 +474,16 @@ p.our-team {
 			CONTACT US
 ************************************/
 
-.h2 {
-	margin: 10px 10px 10px 10px;
+.contact-us {
+	margin-top: 30px;
+	display: grid;
 }
 
-.h3 {
-	margin: 10px 10px 10px 10px;
+.contact-us-row {
+	font-family: Arial, Helvetica, sans-serif;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 20px;
 }
 
 input {
@@ -470,5 +491,69 @@ input {
   box-sizing: border-box;
   padding: 10px;
   margin: 10px 0px 10px 0px;
+}
+
+.message {
+  width: 100%;
+  font-family: sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  
+  height: 6lh; 
+}
+
+button {
+	display: block;
+	box-sizing: border-box; 
+	background-color: rgb(0, 0, 0);
+	padding: 5px 5px 5px 5px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: rgb(218, 169, 107);
+	border: 1px rgb(251, 219, 178) solid;
+	margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+  .contact-us-row {
+    grid-template-columns: 1fr;
+    gap: 0px;
+  }
+
+  .contact-us-order {
+    order: -1;
+  }
+}
+
+/* 1. Responsive wrapper for mobile scrolling */
+.table-container {
+  overflow-x: auto;
+}
+
+/* 2. Core table layout */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse; /* Removes double borders */
+  text-align: left;
+}
+
+/* 3. Header styling */
+.styled-table thead tr {
+  background-color: #f8a007;
+  color: #000000;
+}
+
+/* 4. Cell spacing and horizontal dividers */
+.styled-table th,
+.styled-table td {
+  padding: 12px 16px;
+  border: 1px solid #000000;
+}
+
+footer {
+	background-color: #333;
+	padding: 20px 20px 20px 20px;
+	font-family: Arial, Helvetica, sans-serif;
+	color: #f8a007;
+	line-height: 40px;
 }
 
