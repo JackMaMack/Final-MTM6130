@@ -406,6 +406,7 @@ h3.our-team {
 
 h4.our-team {
 	margin: 0px 0px 10px 10px;
+	font-weight: 300;
 }
 
 p.our-team {
@@ -434,8 +435,16 @@ p.our-team {
 }
 
 @media (max-width: 768px) {
-  .our-team-box-row1 {
+  .our-team-row {
     grid-template-columns: 1fr;
-    gap: 14px;
+    gap: 0px;
+  }
+
+  .team-box-feature {
+    order: -1;
   }
 }
+
+/************************************
+			GOOGLE MAP
+************************************/
